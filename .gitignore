@@ -1,0 +1,24 @@
+# CMake and Visual Studio
+build*/
+cmake-build-*/
+out/
+.vs/
+.vscode/
+CMakeFiles/
+CMakeCache.txt
+CMakeUserPresets.json
+*.user
+*.suo
+*.obj
+*.lib
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.spv
+
+# Runtime output and Word lock files
+imgui.ini
+log.txt
+*.ppm
+~$*
